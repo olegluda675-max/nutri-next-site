@@ -44,11 +44,11 @@
       var d = data[key];
       if (!d) return;
       nodes.forEach(function (n) { n.classList.toggle("is-active", n.getAttribute("data-nn-node") === key); });
-      tree.querySelector("[data-nt-kicker]").innerHTML = '<span class="kicker-dot"></span>' + d.kicker;
-      tree.querySelector("[data-nt-title]").textContent = d.title;
-      tree.querySelector("[data-nt-text]").textContent = d.text;
-      tree.querySelector("[data-nt-more]").textContent = d.more;
-      var a = tree.querySelector("[data-nt-link]");
+      tree.querySelector("[data-nn-t-kicker]").innerHTML = '<span class="kicker-dot"></span>' + d.kicker;
+      tree.querySelector("[data-nn-t-title]").textContent = d.title;
+      tree.querySelector("[data-nn-t-text]").textContent = d.text;
+      tree.querySelector("[data-nn-t-more]").textContent = d.more;
+      var a = tree.querySelector("[data-nn-t-link]");
       a.href = d.href;
       a.textContent = d.link;
       if (d.ext) { a.setAttribute("rel", "noopener"); } else { a.removeAttribute("rel"); }

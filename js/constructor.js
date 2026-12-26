@@ -68,8 +68,8 @@
         </clipPath>
         <linearGradient id="${glassGrad}" x1="0" y1="0" x2="1" y2="1">
           <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
-          <stop offset="45%" stop-color="#c4a6ff" stop-opacity="0.08"/>
-          <stop offset="100%" stop-color="#3fa2f6" stop-opacity="0.16"/>
+          <stop offset="45%" stop-color="#5FE3D0" stop-opacity="0.08"/>
+          <stop offset="100%" stop-color="#15C39E" stop-opacity="0.16"/>
         </linearGradient>
         <linearGradient id="${capGrad}" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0%" stop-color="#ffe07d"/>
@@ -105,16 +105,16 @@
       </defs>
 
       <!-- Тень и кольцо завершённой сборки -->
-      <ellipse cx="150" cy="458" rx="88" ry="14" fill="#060214" opacity="0.65"/>
+      <ellipse cx="150" cy="458" rx="88" ry="14" fill="#04161F" opacity="0.65"/>
       <ellipse class="bottle-complete-ring ${isComplete ? "active" : ""}" cx="150" cy="262" rx="122" ry="206" transform="rotate(-7 150 262)" fill="none" stroke="url(#${ringGrad})" stroke-width="2.4" stroke-dasharray="10 8"/>
 
       <g transform="rotate(-7 150 260)">
         <!-- Пустой стеклянный корпус -->
-        <path d="M116 86 L184 86 L184 128 C184 148 228 164 228 206 L228 424 A26 26 0 0 1 202 450 L98 450 A26 26 0 0 1 72 424 L72 206 C72 164 116 148 116 128 Z" fill="url(#${glassGrad})" stroke="rgba(220,204,255,0.45)" stroke-width="2.2"/>
+        <path d="M116 86 L184 86 L184 128 C184 148 228 164 228 206 L228 424 A26 26 0 0 1 202 450 L98 450 A26 26 0 0 1 72 424 L72 206 C72 164 116 148 116 128 Z" fill="url(#${glassGrad})" stroke="rgba(183,203,214,0.45)" stroke-width="2.2"/>
 
         <!-- Направляющие слоёв (видны до сборки) -->
         <g clip-path="url(#${clipId})" opacity="${isComplete ? 0 : 0.28}">
-          <line x1="65" y1="362" x2="235" y2="362" stroke="#3FA2F6" stroke-width="1.5" stroke-dasharray="5 5"/>
+          <line x1="65" y1="362" x2="235" y2="362" stroke="#5FE3D0" stroke-width="1.5" stroke-dasharray="5 5"/>
           <line x1="65" y1="296" x2="235" y2="296" stroke="#96E246" stroke-width="1.5" stroke-dasharray="5 5"/>
           <line x1="65" y1="234" x2="235" y2="234" stroke="#FFBE3C" stroke-width="1.5" stroke-dasharray="5 5"/>
           <line x1="65" y1="168" x2="235" y2="168" stroke="#FF586E" stroke-width="1.5" stroke-dasharray="5 5"/>
@@ -127,7 +127,7 @@
             <path d="M68 362 Q115 352 150 364 T232 360 L232 456 L68 456 Z" fill="url(#${yogGrad})"/>
             <path d="M76 392 Q128 380 175 394 T224 386" fill="none" stroke="#e4d6c0" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
             <path d="M84 420 Q135 408 182 424 T220 416" fill="none" stroke="#e8dcc8" stroke-width="3.5" stroke-linecap="round" opacity="0.75"/>
-            <rect x="70" y="360" width="160" height="4" fill="#3FA2F6" opacity="0.75"/>
+            <rect x="70" y="360" width="160" height="4" fill="#5FE3D0" opacity="0.75"/>
           </g>
 
           <!-- Слой 02: Функциональный ингредиент (лаймовый пребиотик) -->
@@ -181,25 +181,25 @@
         <!-- Фирменная этикетка на бутылочке -->
         <g>
           <rect x="88" y="256" width="124" height="106" rx="12" fill="rgba(255,252,247,0.95)" stroke="${conf.accent}" stroke-width="2.5"/>
-          <text x="150" y="286" text-anchor="middle" font-family="Unbounded, Montserrat, sans-serif" font-size="16" font-weight="700" fill="#1b1040">Nutri Next</text>
-          <text x="150" y="306" text-anchor="middle" font-family="Manrope, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.6" fill="#d47218">НУТРИ НЕКСТ</text>
+          <text x="150" y="286" text-anchor="middle" font-family="Unbounded, Montserrat, sans-serif" font-size="16" font-weight="700" fill="#07202E">Nutri Next</text>
+          <text x="150" y="306" text-anchor="middle" font-family="Manrope, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.6" fill="#A8683F">НУТРИ НЕКСТ</text>
           <line x1="106" y1="316" x2="194" y2="316" stroke="rgba(27,16,64,0.16)" stroke-width="1"/>
-          <text x="150" y="332" text-anchor="middle" font-family="Manrope, sans-serif" font-size="10.5" font-weight="700" fill="#46961e">Не просто еда</text>
-          <text x="150" y="349" text-anchor="middle" font-family="Manrope, sans-serif" font-size="11.5" font-weight="800" fill="${conf.id === 'racion' ? '#1c6bc4' : '#c22974'}">${conf.shortTitle}</text>
+          <text x="150" y="332" text-anchor="middle" font-family="Manrope, sans-serif" font-size="10.5" font-weight="700" fill="#0E8F74">Не просто еда</text>
+          <text x="150" y="349" text-anchor="middle" font-family="Manrope, sans-serif" font-size="11.5" font-weight="800" fill="${conf.id === 'racion' ? '#0E8F74' : '#A8683F'}">${conf.shortTitle}</text>
         </g>
 
         <!-- Стеклянный блик и контур -->
         <path d="M92 204 L92 418" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity="0.28"/>
         <circle cx="92" cy="182" r="4.5" fill="#ffffff" opacity="0.4"/>
-        <path d="M116 86 L184 86 L184 128 C184 148 228 164 228 206 L228 424 A26 26 0 0 1 202 450 L98 450 A26 26 0 0 1 72 424 L72 206 C72 164 116 148 116 128 Z" fill="none" stroke="rgba(235,224,255,0.68)" stroke-width="2.5"/>
+        <path d="M116 86 L184 86 L184 128 C184 148 228 164 228 206 L228 424 A26 26 0 0 1 202 450 L98 450 A26 26 0 0 1 72 424 L72 206 C72 164 116 148 116 128 Z" fill="none" stroke="rgba(214,236,240,0.68)" stroke-width="2.5"/>
         <!-- Кольцо горлышка -->
-        <rect x="110" y="84" width="80" height="10" rx="5" fill="#fffaf2" stroke="#762ca0" stroke-width="2"/>
+        <rect x="110" y="84" width="80" height="10" rx="5" fill="#fffaf2" stroke="#0E3346" stroke-width="2"/>
 
         <!-- Крышка (закрывается при 4/4) -->
         <g class="bottle-cap-group ${isComplete ? "is-closed" : "is-open"}">
           <path d="M150 48 Q166 18 192 26 Q180 48 150 48 Z" fill="#82e23b"/>
           <path d="M148 48 Q138 26 124 32 Q132 46 148 48 Z" fill="#52c41a"/>
-          <rect x="106" y="50" width="88" height="36" rx="10" fill="url(#${capGrad})" stroke="#762ca0" stroke-width="2.5"/>
+          <rect x="106" y="50" width="88" height="36" rx="10" fill="url(#${capGrad})" stroke="#0E3346" stroke-width="2.5"/>
           <line x1="122" y1="56" x2="122" y2="80" stroke="#a6520e" stroke-width="2" opacity="0.45"/>
           <line x1="136" y1="56" x2="136" y2="80" stroke="#a6520e" stroke-width="2" opacity="0.45"/>
           <line x1="150" y1="56" x2="150" y2="80" stroke="#a6520e" stroke-width="2" opacity="0.45"/>
@@ -345,13 +345,13 @@
       const tabsHtml = fixedMode
         ? ""
         : `<div class="conf-tabs" role="tablist" aria-label="Выбор модели конференции">
-            <button type="button" class="conf-tab ${state.mode === "zdorovie" ? "active" : ""}" data-mode="zdorovie" role="tab" aria-selected="${state.mode === "zdorovie"}" style="--tab-col:#E64998">
+            <button type="button" class="conf-tab ${state.mode === "zdorovie" ? "active" : ""}" data-mode="zdorovie" role="tab" aria-selected="${state.mode === "zdorovie"}" style="--tab-col:#E0A57A">
               <span class="tab-dot"></span>Здоровье · 25–26 марта · Воронеж
             </button>
-            <button type="button" class="conf-tab ${state.mode === "racion" ? "active" : ""}" data-mode="racion" role="tab" aria-selected="${state.mode === "racion"}" style="--tab-col:#3FA2F6">
+            <button type="button" class="conf-tab ${state.mode === "racion" ? "active" : ""}" data-mode="racion" role="tab" aria-selected="${state.mode === "racion"}" style="--tab-col:#5FE3D0">
               <span class="tab-dot"></span>Рацион · 22 апреля · Москва
             </button>
-            <button type="button" class="conf-tab ${state.mode === "compare" ? "active" : ""}" data-mode="compare" role="tab" aria-selected="${state.mode === "compare"}" style="--tab-col:#FFBE3C">
+            <button type="button" class="conf-tab ${state.mode === "compare" ? "active" : ""}" data-mode="compare" role="tab" aria-selected="${state.mode === "compare"}" style="--tab-col:#5FE3D0">
               <span class="tab-dot"></span>Сравнить обе модели
             </button>
           </div>`;
